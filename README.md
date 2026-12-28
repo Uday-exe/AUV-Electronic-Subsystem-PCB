@@ -66,7 +66,7 @@ This PCB is designed for integration into an Autonomous Underwater Vehicle and s
 
 PCB design and layout completed.
 
-Further development involves hardware integration, electrical validation, and testing within the AUV platform.
+Further development involves hardware integration, electrical validation, and testing within the AUV platform. NOTE: This PCB was developed as a part of a 3 layered stack in an autonomous underwater vehicle. Various sensors and components like motor driver, servo driver etc needed to be mounted on the stack therefore I directly created the pcb using measurements without a schematic. 
 
 ---
 
